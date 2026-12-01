@@ -1,10 +1,12 @@
 # Multiscale Analysis of Hyperbolic Geometry Across Neuroscience and Artificial Intelligence
 
+[![Preprint DOI](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.11.26.769613-B31B1B)](https://doi.org/10.64898/2026.11.26.769613)
 [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24416077.svg)](https://doi.org/10.5281/zenodo.24416077)
 [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24579223.svg)](https://doi.org/10.5281/zenodo.24579223)
 
-**Code, research data, and supplementary analyses for the accompanying research manuscript.**
+**Code, research data, and supplementary analyses for the accompanying research article.**
 
+- **Research Article:** Preprint available on bioRxiv — https://doi.org/10.64898/2026.11.26.769613
 - **Research Code:** Archived software release and computational workflows — https://doi.org/10.5281/zenodo.24416077
 - **Research Data:** Supplementary data (Data S1–S3), original data source information, and a demonstration diffusion MRI dataset — https://doi.org/10.5281/zenodo.24579223
 
